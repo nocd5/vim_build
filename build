@@ -25,7 +25,7 @@ make -C src -f Make_ming.mak \
     VIMDLL=yes \
     PROPORTIONAL_FONTS=yes \
     LUA=../../LuaJIT/src DYNAMIC_LUA=yes LUA_VER=51 \
-    PYTHON3=yes PYTHON3INC=-I../../python3/Include PYTHON3_VER=39 \
+    PYTHON3=yes PYTHON3INC=-I../../python3/Include PYTHON3_VER=314 \
     STATIC_STDCPLUS=yes \
     -j 6
 
