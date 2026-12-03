@@ -7,7 +7,7 @@ pushd .build
 
 git clone --depth 5 https://github.com/vim/vim vim
 
-git clone --depth 1 --single-branch -b 3.9 https://github.com/python/cpython python3
+git clone --depth 1 --single-branch -b 3.14 https://github.com/python/cpython python3
 cp python3/PC/pyconfig.h python3/Include
 
 git clone --depth 1 --single-branch -b v2.1 https://github.com/LuaJIT/LuaJIT LuaJIT
